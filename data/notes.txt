@@ -1,0 +1,39 @@
+Java Programming Notes
+
+Introduction
+Java is a high-level, object-oriented programming language.
+
+Features
+- Platform Independent
+- Object Oriented
+- Secure
+- Robust
+- Portable
+- Multithreaded
+
+OOP Concepts
+Class: A blueprint for creating objects.
+Object: An instance of a class.
+Encapsulation: Wrapping data and methods.
+Inheritance: One class acquires properties of another.
+Polymorphism: Same method behaves differently.
+Abstraction: Hiding implementation details.
+
+Collections
+ArrayList
+LinkedList
+HashMap
+
+Exception Handling
+try
+catch
+finally
+throw
+throws
+
+JDBC Steps
+1. Load Driver
+2. Create Connection
+3. Create Statement
+4. Execute Query
+5. Close Connection
